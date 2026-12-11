@@ -1,7 +1,34 @@
-# [snippetry](https://snippetry.com)
+# snippetry
+
+> [!NOTE]
+> **Archived** — `snippetry.com` has been sunset and is no longer live.
+>
+> *"People, who can’t throw something important away, can never hope to change anything."* — Armin Arlert
+>
+> ```js
+> if (letGo(snippetry)) {
+>   change()
+> }
+> ```
 
 ## Life. Coded.
 
 #### level up your cognitive muscles by transforming famous quotes into code🧠💪
 
-![snippetry.com](https://res.cloudinary.com/nshemesh/image/upload/w_400,h_400/v1703964215/snippetry/meta_square.png)
+### Screenshots
+
+#### Dark Mode
+
+![Snippetry dark mode](./screenshots/home-dark.png)
+
+#### Light Mode
+
+![Snippetry light mode](./screenshots/home-light.png)
+
+#### Snippets Feed
+
+![Snippetry snippets feed](./screenshots/snippets-feed.png)
+
+### Tech Stack
+
+SvelteKit · Svelte · TypeScript · Tailwind CSS · Drizzle ORM · LibSQL · TipTap · Shiki
